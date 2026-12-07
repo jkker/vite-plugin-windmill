@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       windmill-client:
-        specifier: ^1.899.0
-        version: 1.899.0
+        specifier: ^1.902.0
+        version: 1.902.4
       yaml:
         specifier: ^2.8.3
         version: 2.8.3
@@ -870,8 +870,8 @@ packages:
       yaml:
         optional: true
 
-  windmill-client@1.899.0:
-    resolution: {integrity: sha512-JOgUlfi41NYIItDws5WIK209K6jc2jxtuXg9lDqbuiT1ioIglHVnEmRicQKOWABIvkVNL1W/9dgNcJQSemPxPA==}
+  windmill-client@1.902.4:
+    resolution: {integrity: sha512-PAj1IyIgV8pwd+Wuj0zSrLv6y0/5nQg7lZqKkFiTwe5hlGY1G8AInqUb6SV2qifLkT/6Y5S3V7a7388YuS8Q7Q==}
 
   ws@8.20.0:
     resolution: {integrity: sha512-sAt8BhgNbzCtgGbt2OxmpuryO63ZoDk/sqaB/znQm94T4fCEsy/yV+7CdC1kJhOU9lboAEU7R3kquuycDoibVA==}
@@ -1478,7 +1478,7 @@ snapshots:
       fsevents: 2.3.3
       yaml: 2.8.3
 
-  windmill-client@1.899.0: {}
+  windmill-client@1.902.4: {}
 
   ws@8.20.0: {}
 
