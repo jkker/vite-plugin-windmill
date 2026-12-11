@@ -17,9 +17,9 @@ This package version tracks Windmill minor releases. New package versions are pu
 
 <!-- windmill-release:compat-start -->
 
-Current release line: `1.906.x`
+Current release line: `1.907.x`
 
-It currently depends on `windmill-client@^1.906.0` and bundles `rawAppWmillTs.ts` generated from `windmill-labs/windmill@v1.906.0`.
+It currently depends on `windmill-client@^1.907.0` and bundles `rawAppWmillTs.ts` generated from `windmill-labs/windmill@v1.907.0`.
 
 <!-- windmill-release:compat-end -->
 
